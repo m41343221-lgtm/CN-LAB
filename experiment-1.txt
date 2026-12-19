@@ -1,0 +1,168 @@
+Windows PowerShell 5.1
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+PS C:\Users\M.Bhavana\OneDrive\Desktop> ipconfig
+
+Windows IP Configuration
+
+
+Unknown adapter McAfee VPN:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Local Area Connection* 1:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Local Area Connection* 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . :
+   IPv6 Address. . . . . . . . . . . : 2401:4900:60df:e6d2:6e2f:2987:3fc0:ad41
+   Temporary IPv6 Address. . . . . . : 2401:4900:60df:e6d2:a467:8aa:5c69:7c56
+   Link-local IPv6 Address . . . . . : fe80::c9c0:f13f:7088:3e53%6
+   IPv4 Address. . . . . . . . . . . : 10.236.206.84
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . : fe80::24f9:feff:fecd:ea73%6
+                                       10.236.206.208
+PS C:\Users\M.Bhavana\OneDrive\Desktop> ipconfig /all
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : bhavana
+   Primary Dns Suffix  . . . . . . . :
+   Node Type . . . . . . . . . . . . : Mixed
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Unknown adapter McAfee VPN:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : TAP-Windows Adapter V9
+   Physical Address. . . . . . . . . : 00-FF-9D-6D-8A-B1
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Local Area Connection* 1:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter
+   Physical Address. . . . . . . . . : 2A-2E-89-E6-CC-C3
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Local Area Connection* 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter #2
+   Physical Address. . . . . . . . . : 2E-2E-89-E6-CC-C3
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Realtek RTL8852BE-VS WiFi 6 802.11ax PCIe Adapter
+   Physical Address. . . . . . . . . : 28-2E-89-E6-CC-C3
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   IPv6 Address. . . . . . . . . . . : 2401:4900:60df:e6d2:6e2f:2987:3fc0:ad41(Preferred)
+   Temporary IPv6 Address. . . . . . : 2401:4900:60df:e6d2:a467:8aa:5c69:7c56(Preferred)
+   Link-local IPv6 Address . . . . . : fe80::c9c0:f13f:7088:3e53%6(Preferred)
+   IPv4 Address. . . . . . . . . . . : 10.236.206.84(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Lease Obtained. . . . . . . . . . : 18 December 2026 14:42:32
+   Lease Expires . . . . . . . . . . : 18 December 2026 15:50:10
+   Default Gateway . . . . . . . . . : fe80::24f9:feff:fecd:ea73%6
+                                       10.236.206.208
+   DHCP Server . . . . . . . . . . . : 10.236.206.208
+   DHCPv6 IAID . . . . . . . . . . . : 86519433
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-2E-FB-09-25-0C-37-96-06-3E-6B
+   DNS Servers . . . . . . . . . . . : 10.236.206.208
+                                       2401:4900:60df:e6d2::8d
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+Ethernet adapter Bluetooth Network Connection:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Bluetooth Device (Personal Area Network)
+   Physical Address. . . . . . . . . : 28-2E-89-E6-CC-C4
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+PS C:\Users\M.Bhavana\OneDrive\Desktop> ping 127.0.0.1
+
+Pinging 127.0.0.1 with 32 bytes of data:
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+
+Ping statistics for 127.0.0.1:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+PS C:\Users\M.Bhavana\OneDrive\Desktop> ping 192.168.1.1
+
+Pinging 192.168.1.1 with 32 bytes of data:
+Request timed out.
+Request timed out.
+Request timed out.
+Request timed out.
+
+Ping statistics for 192.168.1.1:
+    Packets: Sent = 4, Received = 0, Lost = 4 (100% loss),
+PS C:\Users\M.Bhavana\OneDrive\Desktop> ping 8.8.8.8
+
+Pinging 8.8.8.8 with 32 bytes of data:
+Reply from 8.8.8.8: bytes=32 time=129ms TTL=115
+Reply from 8.8.8.8: bytes=32 time=84ms TTL=115
+Reply from 8.8.8.8: bytes=32 time=193ms TTL=115
+Reply from 8.8.8.8: bytes=32 time=92ms TTL=115
+
+Ping statistics for 8.8.8.8:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 84ms, Maximum = 193ms, Average = 124ms
+PS C:\Users\M.Bhavana\OneDrive\Desktop> nslookup google.com
+Server:  UnKnown
+Address:  10.236.206.208
+
+Non-authoritative answer:
+Name:    google.com
+Addresses:  2404:6800:4007:82f::200e
+          172.217.24.110
+
+PS C:\Users\M.Bhavana\OneDrive\Desktop> tracert google.com
+
+Tracing route to google.com [2404:6800:4007:82f::200e]
+over a maximum of 30 hops:
+
+  1    58 ms    11 ms     3 ms  2401:4900:60df:e6d2::8d
+  2     *        *        *     Request timed out.
+  3   106 ms   200 ms    90 ms  2401:4900:0:7e1::1
+  4    46 ms   101 ms   203 ms  2401:4900:d0:4600::2d2
+  5   107 ms    99 ms   100 ms  2401:4900:0:6f8::11
+  6   124 ms   100 ms   100 ms  2404:a800:3a00:201::d5
+  7     *      142 ms   300 ms  2404:a800::92
+  8   111 ms   303 ms    99 ms  pnmaaa-be-in-x0e.1e100.net [2404:6800:4007:82f::200e]
+
+Trace complete.
+PS C:\Users\M.Bhavana\OneDrive\Desktop> getmac
+
+Physical Address    Transport Name
+=================== ==========================================================
+28-2E-89-E6-CC-C4   Media disconnected
+28-2E-89-E6-CC-C3   \Device\Tcpip_{3A99B449-6759-43A2-9ABB-6D04C984C8D9}
+00-FF-9D-6D-8A-B1   Media disconnected
+
+
